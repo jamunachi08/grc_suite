@@ -1,0 +1,54 @@
+[project]
+name = "grc_suite"
+authors = [
+    { name = "Your Organization", email = "admin@example.com" }
+]
+description = "Governance, Risk & Compliance suite for Frappe/ERPNext"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # "frappe~=15.0.0" # left commented out to avoid version conflicts, per Frappe convention
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.dev-dependencies]
+# package_name = "~=1.1.0"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "F",
+    "E",
+    "W",
+    "I",
+    "UP",
+    "B",
+    "RUF",
+]
+ignore = [
+    "B017",
+    "B018",
+    "B023",
+    "B904",
+    "E101",
+    "E402",
+    "E501",
+    "E741",
+    "F401",
+    "F403",
+    "F405",
+    "W191",
+    "RUF001",
+    "RUF012",
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "tab"
