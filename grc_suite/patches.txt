@@ -1,0 +1,2 @@
+# Patches added in future phases will be listed here, one per line
+# e.g. grc_suite.patches.v0_2.add_control_doctype
